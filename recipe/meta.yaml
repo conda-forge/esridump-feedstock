@@ -1,13 +1,13 @@
 {% set name = "esridump" %}
-{% set version = "1.13.0" %}
+{% set version = "1.14.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/esridump-{{ version }}.tar.gz
-  sha256: 3ea0b856da1a55b327375fb1eec24d08ec2a5eeda8700a9e696159252876dca7
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/esridump-{{ version }}.tar.gz
+  sha256: 1a8180b7194d21c1aca07befc2a9183cbd0ecbc3c35a5199d0c51aabd67e5a65
 
 build:
   noarch: python
